@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#0d2419">
+    <meta name="description" content="A little Christmas magic, made just for Siyu.">
+    <title>For Siyu, with love · A Christmas wish</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="snow" id="snow" aria-hidden="true"></div>
+    <header class="site-header"><a class="brand" href="#home"><span>❄</span>For Siyu.</a>
+        <nav class="nav"><a href="#letter">The letter</a><a href="#memories">Our cute memories</a><a
+                href="#gifts">Little gifts</a><a href="#future">Our future plans</a></nav>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <div class="eyebrow">A little Christmas gift for my babyy</div>
+                <h1>Merry Christmas,<em>Siyu. ✧</em></h1>
+                <p class="hero-text"><span>A little gift for my cutu santa 🎅🏻</span><span>Love you a lot, mera
+                        bachha.</span><span>Chalo, ab jaldi se neeche click karo ❤️</span></p>
+                <a class="primary-cta" href="#letter"><span class="gift-icon">♧</span>Chalo, click karo na ❤️<span
+                        class="arrow">→</span></a>
+                <div class="signature">Made with love ♡ <b>by your bhondu</b></div>
+            </div>
+            <div class="hero-art" role="img"
+                aria-label="A warmly lit Christmas tree decorated with gold and burgundy ornaments"></div>
+        </section>
+        <!-- <div class="intro-ribbon"><span>One very special girl.</span><span class="star">☆</span><span>A few little surprises.</span><span class="star">☆</span><span>Endless reasons to smile.</span></div> -->
+        <section class="section light" id="letter">
+            <div class="section-head">
+                <div class="section-number">01　—　Sealed with a bohot sara love</div>
+                <h2>A letter, just for my siyuu.</h2>
+                <p>Open it with your pretty soft hands.</p>
+            </div>
+            <div class="letter-wrap"><button class="envelope" id="envelope" aria-label="Open the letter"><span
+                        class="envelope-back"></span><span class="envelope-flap"></span><span
+                        class="envelope-front"></span><span class="seal">♥</span><span class="envelope-label">tap the
+                        seal to open</span></button>
+                <article class="letter-content" id="letterContent">
+                    <div id="letterText"></div>
+                    <p class="sign">With love,<br>your bhondu ♡</p>
+                </article>
+            </div>
+        </section>
+        <section class="section light" id="memories">
+            <div class="section-head">
+                <div class="section-number">02　—　The moments I’d keep forever</div>
+                <h2>Our little collection of us.</h2>
+                <p>First dates, little adventures, and the in-between magic.</p>
+            </div>
+            <div class="memories-grid" id="memoryGrid"></div>
+        </section>
+        <section class="section dark gifts-section" id="gifts">
+            <div class="section-head">
+                <div class="section-number">03　—　A few little surprises</div>
+                <h2>Cute gifts for my cute babyyy</h2>
+                <p>A little something behind every ribbon. Go on, be curious.</p>
+            </div>
+            <div class="gift-grid" id="giftGrid"></div>
+            <div class="gift-progress" id="giftProgress">0 of 7 little gifts unwrapped</div>
+        </section>
+        <!-- <section class="section light" id="quiz">
+            <div class="section-head">
+                <div class="section-number">05　—　A tiny test of us</div>
+                <h2>How well do you know us?</h2>
+                <p>There are no wrong answers. Okay, maybe one or two. 😂</p>
+            </div>
+            <div class="quiz-box">
+                <div class="quiz-progress" id="quizProgress">QUESTION 1 OF 3</div>
+                <h3 id="quizQuestion"></h3>
+                <div class="quiz-answers" id="quizAnswers"></div>
+                <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p><button class="next-btn"
+                    id="nextQuestion">Next question →</button>
+            </div>
+        </section> -->
+        <section class="final">
+            <div class="section-number">One last little wish</div>
+            <h2>If I could ask Santa for just one thing, it would be more moments with you.</h2>
+            <p>Merry Christmas, Siyu ❤️</p>
+            <div class="signature">With love, <b>your favourite photographer 😉</b></div>
+        </section>
+    </main>
+    <footer><span>Made with love ♡ by your bhondu</span><span>A little Christmas magic, just for Siyu.</span></footer>
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-hidden="true">
+        <div class="modal-card"><button class="close" id="closeModal" aria-label="Close">×</button>
+            <div class="tiny">A LITTLE SURPRISE</div>
+            <h3 id="modalTitle"></h3>
+            <p id="modalBody"></p>
+        </div>
+    </div>
+    <audio id="bgMusic" src="assets/christmas.wav" preload="auto" autoplay loop playsinline></audio>
+    <script src="script.js"></script>
+</body>
+
+</html>
